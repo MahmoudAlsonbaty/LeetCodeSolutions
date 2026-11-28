@@ -29,7 +29,7 @@
       "2026-11-22": 6,
       "2026-11-23": 2,
       "2026-11-26": 1,
-      "2026-11-28": 9
+      "2026-11-28": 17
     },
     "streak": 17,
     "totalActiveDays": 29,
@@ -77,6 +77,16 @@
         "Binary Tree"
       ]
     },
+    "103": {
+      "acRate": 64.8,
+      "difficulty": "Medium",
+      "slug": "binary-tree-zigzag-level-order-traversal",
+      "tags": [
+        "Tree",
+        "Breadth-First Search",
+        "Binary Tree"
+      ]
+    },
     "104": {
       "acRate": 78.8,
       "difficulty": "Easy",
@@ -106,6 +116,17 @@
         "Array",
         "Two Pointers",
         "Greedy"
+      ]
+    },
+    "112": {
+      "acRate": 56.1,
+      "difficulty": "Easy",
+      "slug": "path-sum",
+      "tags": [
+        "Tree",
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Binary Tree"
       ]
     },
     "1207": {
@@ -401,6 +422,15 @@
         "Sliding Window"
       ]
     },
+    "2236": {
+      "acRate": 85.2,
+      "difficulty": "Easy",
+      "slug": "root-equals-sum-of-children",
+      "tags": [
+        "Tree",
+        "Binary Tree"
+      ]
+    },
     "2243": {
       "acRate": 77.6,
       "difficulty": "Easy",
@@ -660,6 +690,17 @@
       "slug": "create-grid-with-exactly-one-path",
       "tags": []
     },
+    "404": {
+      "acRate": 63.3,
+      "difficulty": "Easy",
+      "slug": "sum-of-left-leaves",
+      "tags": [
+        "Tree",
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Binary Tree"
+      ]
+    },
     "41": {
       "acRate": 44.1,
       "difficulty": "Hard",
@@ -805,6 +846,16 @@
         "Array",
         "Hash Table",
         "String"
+      ]
+    },
+    "958": {
+      "acRate": 59.7,
+      "difficulty": "Medium",
+      "slug": "check-completeness-of-a-binary-tree",
+      "tags": [
+        "Tree",
+        "Breadth-First Search",
+        "Binary Tree"
       ]
     },
     "973": {

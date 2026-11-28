@@ -14,7 +14,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./.github/readme/assets/stats-dark.svg">
-  <img src="./.github/readme/assets/stats-light.svg" alt="77 problems solved" width="720">
+  <img src="./.github/readme/assets/stats-light.svg" alt="82 problems solved" width="720">
 </picture>
 </p>
 <p align="center">
@@ -35,14 +35,14 @@
 | | Problem | Difficulty | Pushed |
 |:-:|---|:-:|:-:|
 | ✅ | [3360. Stone Removal Game](https://leetcode.com/problems/stone-removal-game/) | $\color{#00b8a3}{\textsf{Easy}}$ | Nov 28, 2026 |
+| ✅ | [2236. Root Equals Sum of Children](https://leetcode.com/problems/root-equals-sum-of-children/) | $\color{#00b8a3}{\textsf{Easy}}$ | Nov 28, 2026 |
 | ✅ | [1352. Product of the Last K Numbers](https://leetcode.com/problems/product-of-the-last-k-numbers/) | $\color{#ffc01e}{\textsf{Medium}}$ | Nov 28, 2026 |
+| ✅ | [958. Check Completeness of a Binary Tree](https://leetcode.com/problems/check-completeness-of-a-binary-tree/) | $\color{#ffc01e}{\textsf{Medium}}$ | Nov 28, 2026 |
 | ✅ | [953. Verifying an Alien Dictionary](https://leetcode.com/problems/verifying-an-alien-dictionary/) | $\color{#00b8a3}{\textsf{Easy}}$ | Nov 28, 2026 |
-| ✅ | [918. Maximum Sum Circular Subarray](https://leetcode.com/problems/maximum-sum-circular-subarray/) | $\color{#ffc01e}{\textsf{Medium}}$ | Nov 28, 2026 |
-| ✅ | [287. Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number/) | $\color{#ffc01e}{\textsf{Medium}}$ | Nov 28, 2026 |
 
 ## Problem List
 
-<sub>77 solved &nbsp;·&nbsp; 36 Easy &nbsp;·&nbsp; 35 Medium &nbsp;·&nbsp; 6 Hard</sub>
+<sub>82 solved &nbsp;·&nbsp; 39 Easy &nbsp;·&nbsp; 37 Medium &nbsp;·&nbsp; 6 Hard</sub>
 
 | Status | Title | Acceptance | Difficulty | Solution |
 |:-:|---|:-:|:-:|:-:|
@@ -66,8 +66,10 @@
 | ✅ | [100. Same Tree](https://leetcode.com/problems/same-tree/) | 68.3% | $\color{#00b8a3}{\textsf{Easy}}$ | [C++](./Problems/P100%20-%20Same%20Tree%20-%20Easy) |
 | ✅ | [101. Symmetric Tree](https://leetcode.com/problems/symmetric-tree/) | 62.3% | $\color{#00b8a3}{\textsf{Easy}}$ | [C++](./Problems/P101%20-%20Symmetric%20Tree%20-%20Easy) |
 | ✅ | [102. Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/) | 73.8% | $\color{#ffc01e}{\textsf{Medium}}$ | [C++](./Problems/P102%20-%20Binary%20Tree%20Level%20Order%20Traversal%20-%20Medium) |
+| ✅ | [103. Binary Tree Zigzag Level Order Traversal](https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/) | 64.8% | $\color{#ffc01e}{\textsf{Medium}}$ | [C++](./Problems/P103%20-%20Binary%20Tree%20Zigzag%20Level%20Order%20Traversal%20-%20Medium) |
 | ✅ | [104. Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | 78.8% | $\color{#00b8a3}{\textsf{Easy}}$ | [C++](./Problems/P104%20-%20Maximum%20Depth%20of%20Binary%20Tree%20-%20Easy) |
 | ✅ | [107. Binary Tree Level Order Traversal II](https://leetcode.com/problems/binary-tree-level-order-traversal-ii/) | 69.4% | $\color{#ffc01e}{\textsf{Medium}}$ | [C++](./Problems/P107%20-%20Binary%20Tree%20Level%20Order%20Traversal%20II%20-%20Medium) |
+| ✅ | [112. Path Sum](https://leetcode.com/problems/path-sum/) | 56.1% | $\color{#00b8a3}{\textsf{Easy}}$ | [C++](./Problems/P112%20-%20Path%20Sum%20-%20Easy) |
 | ✅ | [121. Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | 57.6% | $\color{#00b8a3}{\textsf{Easy}}$ | [C++](./Problems/P121%20-%20Best%20Time%20to%20Buy%20and%20Sell%20Stock%20-%20Easy) |
 | ✅ | [125. Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | 54.6% | $\color{#00b8a3}{\textsf{Easy}}$ | [C++](./Problems/P125%20-%20Valid%20Palindrome%20-%20Easy) |
 | ✅ | [141. Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/) | 55.3% | $\color{#00b8a3}{\textsf{Easy}}$ | [C++](./Problems/P141%20-%20Linked%20List%20Cycle%20-%20Easy) |
@@ -91,6 +93,7 @@
 | ✅ | [287. Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number/) | 65.1% | $\color{#ffc01e}{\textsf{Medium}}$ | [C++](./Problems/P287%20-%20Find%20the%20Duplicate%20Number%20-%20Medium) |
 | ✅ | [326. Power of Three](https://leetcode.com/problems/power-of-three/) | 51.8% | $\color{#00b8a3}{\textsf{Easy}}$ | [C++](./Problems/P326%20-%20Power%20of%20Three%20-%20Easy) |
 | ✅ | [347. Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | 67.7% | $\color{#ffc01e}{\textsf{Medium}}$ | [C++](./Problems/P347%20-%20Top%20K%20Frequent%20Elements%20-%20Medium) |
+| ✅ | [404. Sum of Left Leaves](https://leetcode.com/problems/sum-of-left-leaves/) | 63.3% | $\color{#00b8a3}{\textsf{Easy}}$ | [C++](./Problems/P404%20-%20Sum%20of%20Left%20Leaves%20-%20Easy) |
 | ✅ | [463. Island Perimeter](https://leetcode.com/problems/island-perimeter/) | 74.5% | $\color{#00b8a3}{\textsf{Easy}}$ | [C++](./Problems/P463%20-%20Island%20Perimeter%20-%20Easy) |
 | ✅ | [496. Next Greater Element I](https://leetcode.com/problems/next-greater-element-i/) | 77.0% | $\color{#00b8a3}{\textsf{Easy}}$ | [C++](./Problems/P496%20-%20Next%20Greater%20Element%20I%20-%20Easy) |
 | ✅ | [560. Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | 48.4% | $\color{#ffc01e}{\textsf{Medium}}$ | [C++](./Problems/P560%20-%20Subarray%20Sum%20Equals%20K%20-%20Medium) |
@@ -99,6 +102,7 @@
 | ✅ | [846. Hand of Straights](https://leetcode.com/problems/hand-of-straights/) | 58.5% | $\color{#ffc01e}{\textsf{Medium}}$ | [C++](./Problems/P846%20-%20Hand%20of%20Straights%20-%20Medium) |
 | ✅ | [918. Maximum Sum Circular Subarray](https://leetcode.com/problems/maximum-sum-circular-subarray/) | 52.0% | $\color{#ffc01e}{\textsf{Medium}}$ | [C++](./Problems/P918%20-%20Maximum%20Sum%20Circular%20Subarray%20-%20Medium) |
 | ✅ | [953. Verifying an Alien Dictionary](https://leetcode.com/problems/verifying-an-alien-dictionary/) | 56.2% | $\color{#00b8a3}{\textsf{Easy}}$ | [C++](./Problems/P953%20-%20Verifying%20an%20Alien%20Dictionary%20-%20Easy) |
+| ✅ | [958. Check Completeness of a Binary Tree](https://leetcode.com/problems/check-completeness-of-a-binary-tree/) | 59.7% | $\color{#ffc01e}{\textsf{Medium}}$ | [C++](./Problems/P958%20-%20Check%20Completeness%20of%20a%20Binary%20Tree%20-%20Medium) |
 | ✅ | [973. K Closest Points to Origin](https://leetcode.com/problems/k-closest-points-to-origin/) | 69.5% | $\color{#ffc01e}{\textsf{Medium}}$ | [C++](./Problems/P973%20-%20K%20Closest%20Points%20to%20Origin%20-%20Medium) |
 | ✅ | [994. Rotting Oranges](https://leetcode.com/problems/rotting-oranges/) | 59.7% | $\color{#ffc01e}{\textsf{Medium}}$ | [C++](./Problems/P994%20-%20Rotting%20Oranges%20-%20Medium) |
 | ✅ | [1207. Unique Number of Occurrences](https://leetcode.com/problems/unique-number-of-occurrences/) | 79.0% | $\color{#00b8a3}{\textsf{Easy}}$ | [C++](./Problems/P1207%20-%20Unique%20Number%20of%20Occurrences%20-%20Easy) |
@@ -112,6 +116,7 @@
 | ✅ | [1991. Find the Middle Index in Array](https://leetcode.com/problems/find-the-middle-index-in-array/) | 70.9% | $\color{#00b8a3}{\textsf{Easy}}$ | [C++](./Problems/P1991%20-%20Find%20the%20Middle%20Index%20in%20Array%20-%20Easy) |
 | ✅ | [2075. Decode the Slanted Ciphertext](https://leetcode.com/problems/decode-the-slanted-ciphertext/) | 67.7% | $\color{#ffc01e}{\textsf{Medium}}$ | [C++](./Problems/P2075%20-%20Decode%20the%20Slanted%20Ciphertext%20-%20Medium) |
 | ✅ | [2124. Check if All A's Appears Before All B's](https://leetcode.com/problems/check-if-all-as-appears-before-all-bs/) | 78.4% | $\color{#00b8a3}{\textsf{Easy}}$ | [C++](./Problems/P2124%20-%20Check%20if%20All%20A%27s%20Appears%20Before%20All%20B%27s%20-%20Easy) |
+| ✅ | [2236. Root Equals Sum of Children](https://leetcode.com/problems/root-equals-sum-of-children/) | 85.2% | $\color{#00b8a3}{\textsf{Easy}}$ | [C++](./Problems/P2236%20-%20Root%20Equals%20Sum%20of%20Children%20-%20Easy) |
 | ✅ | [2243. Calculate Digit Sum of a String](https://leetcode.com/problems/calculate-digit-sum-of-a-string/) | 77.6% | $\color{#00b8a3}{\textsf{Easy}}$ | [C++](./Problems/P2243%20-%20Calculate%20Digit%20Sum%20of%20a%20String%20-%20Easy) |
 | ✅ | [2279. Maximum Bags With Full Capacity of Rocks](https://leetcode.com/problems/maximum-bags-with-full-capacity-of-rocks/) | 68.4% | $\color{#ffc01e}{\textsf{Medium}}$ | [C++](./Problems/P2279%20-%20Maximum%20Bags%20With%20Full%20Capacity%20of%20Rocks%20-%20Medium) |
 | ✅ | [2390. Removing Stars From a String](https://leetcode.com/problems/removing-stars-from-a-string/) | 80.1% | $\color{#ffc01e}{\textsf{Medium}}$ | [C++](./Problems/P2390%20-%20Removing%20Stars%20From%20a%20String%20-%20Medium) |
