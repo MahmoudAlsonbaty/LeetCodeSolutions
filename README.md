@@ -14,7 +14,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./.github/readme/assets/stats-dark.svg">
-  <img src="./.github/readme/assets/stats-light.svg" alt="82 problems solved" width="720">
+  <img src="./.github/readme/assets/stats-light.svg" alt="90 problems solved" width="720">
 </picture>
 </p>
 <p align="center">
@@ -34,15 +34,15 @@
 
 | | Problem | Difficulty | Pushed |
 |:-:|---|:-:|:-:|
-| ✅ | [3360. Stone Removal Game](https://leetcode.com/problems/stone-removal-game/) | $\color{#00b8a3}{\textsf{Easy}}$ | Nov 28, 2026 |
-| ✅ | [2236. Root Equals Sum of Children](https://leetcode.com/problems/root-equals-sum-of-children/) | $\color{#00b8a3}{\textsf{Easy}}$ | Nov 28, 2026 |
-| ✅ | [1352. Product of the Last K Numbers](https://leetcode.com/problems/product-of-the-last-k-numbers/) | $\color{#ffc01e}{\textsf{Medium}}$ | Nov 28, 2026 |
-| ✅ | [958. Check Completeness of a Binary Tree](https://leetcode.com/problems/check-completeness-of-a-binary-tree/) | $\color{#ffc01e}{\textsf{Medium}}$ | Nov 28, 2026 |
-| ✅ | [953. Verifying an Alien Dictionary](https://leetcode.com/problems/verifying-an-alien-dictionary/) | $\color{#00b8a3}{\textsf{Easy}}$ | Nov 28, 2026 |
+| ✅ | [987. Vertical Order Traversal of a Binary Tree](https://leetcode.com/problems/vertical-order-traversal-of-a-binary-tree/) | $\color{#ff375f}{\textsf{Hard}}$ | Nov 29, 2026 |
+| ✅ | [692. Top K Frequent Words](https://leetcode.com/problems/top-k-frequent-words/) | $\color{#ffc01e}{\textsf{Medium}}$ | Nov 29, 2026 |
+| ✅ | [543. Diameter of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/) | $\color{#00b8a3}{\textsf{Easy}}$ | Nov 29, 2026 |
+| ✅ | [530. Minimum Absolute Difference in BST](https://leetcode.com/problems/minimum-absolute-difference-in-bst/) | $\color{#00b8a3}{\textsf{Easy}}$ | Nov 29, 2026 |
+| ✅ | [235. Lowest Common Ancestor of a Binary Search Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/) | $\color{#ffc01e}{\textsf{Medium}}$ | Nov 29, 2026 |
 
 ## Problem List
 
-<sub>82 solved &nbsp;·&nbsp; 39 Easy &nbsp;·&nbsp; 37 Medium &nbsp;·&nbsp; 6 Hard</sub>
+<sub>90 solved &nbsp;·&nbsp; 42 Easy &nbsp;·&nbsp; 41 Medium &nbsp;·&nbsp; 7 Hard</sub>
 
 | Status | Title | Acceptance | Difficulty | Solution |
 |:-:|---|:-:|:-:|:-:|
@@ -79,12 +79,16 @@
 | ✅ | [145. Binary Tree Postorder Traversal](https://leetcode.com/problems/binary-tree-postorder-traversal/) | 79.3% | $\color{#00b8a3}{\textsf{Easy}}$ | [C++](./Problems/P145%20-%20Binary%20Tree%20Postorder%20Traversal%20-%20Easy) |
 | ✅ | [179. Largest Number](https://leetcode.com/problems/largest-number/) | 44.1% | $\color{#ffc01e}{\textsf{Medium}}$ | [C++](./Problems/P179%20-%20Largest%20Number%20-%20Medium) |
 | ✅ | [200. Number of Islands](https://leetcode.com/problems/number-of-islands/) | 65.4% | $\color{#ffc01e}{\textsf{Medium}}$ | [C++](./Problems/P200%20-%20Number%20of%20Islands%20-%20Medium) |
+| ✅ | [208. Implement Trie (Prefix Tree)](https://leetcode.com/problems/implement-trie-prefix-tree/) | 70.3% | $\color{#ffc01e}{\textsf{Medium}}$ | [C++](./Problems/P208%20-%20Implement%20Trie%20%28Prefix%20Tree%29%20-%20Medium) |
 | ✅ | [215. Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) | 69.5% | $\color{#ffc01e}{\textsf{Medium}}$ | [C++](./Problems/P215%20-%20Kth%20Largest%20Element%20in%20an%20Array%20-%20Medium) |
 | ✅ | [217. Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | 64.9% | $\color{#00b8a3}{\textsf{Easy}}$ | [C++](./Problems/P217%20-%20Contains%20Duplicate%20-%20Easy) |
 | ✅ | [219. Contains Duplicate II](https://leetcode.com/problems/contains-duplicate-ii/) | 52.2% | $\color{#00b8a3}{\textsf{Easy}}$ | [C++](./Problems/P219%20-%20Contains%20Duplicate%20II%20-%20Easy) |
 | ✅ | [225. Implement Stack using Queues](https://leetcode.com/problems/implement-stack-using-queues/) | 70.5% | $\color{#00b8a3}{\textsf{Easy}}$ | [C++](./Problems/P225%20-%20Implement%20Stack%20using%20Queues%20-%20Easy) |
+| ✅ | [226. Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/) | 80.6% | $\color{#00b8a3}{\textsf{Easy}}$ | [C++](./Problems/P226%20-%20Invert%20Binary%20Tree%20-%20Easy) |
+| ✅ | [230. Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) | 77.5% | $\color{#ffc01e}{\textsf{Medium}}$ | [C++](./Problems/P230%20-%20Kth%20Smallest%20Element%20in%20a%20BST%20-%20Medium) |
 | ✅ | [231. Power of Two](https://leetcode.com/problems/power-of-two/) | 50.7% | $\color{#00b8a3}{\textsf{Easy}}$ | [C++](./Problems/P231%20-%20Power%20of%20Two%20-%20Easy) |
 | ✅ | [232. Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) | 70.3% | $\color{#00b8a3}{\textsf{Easy}}$ | [C++](./Problems/P232%20-%20Implement%20Queue%20using%20Stacks%20-%20Easy) |
+| ✅ | [235. Lowest Common Ancestor of a Binary Search Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/) | 71.7% | $\color{#ffc01e}{\textsf{Medium}}$ | [C++](./Problems/P235%20-%20Lowest%20Common%20Ancestor%20of%20a%20Binary%20Search%20Tree%20-%20Medium) |
 | ✅ | [236. Lowest Common Ancestor of a Binary Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/) | 70.4% | $\color{#ffc01e}{\textsf{Medium}}$ | [C++](./Problems/P236%20-%20Lowest%20Common%20Ancestor%20of%20a%20Binary%20Tree%20-%20Medium) |
 | ✅ | [238. Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | 69.4% | $\color{#ffc01e}{\textsf{Medium}}$ | [C++](./Problems/P238%20-%20Product%20of%20Array%20Except%20Self%20-%20Medium) |
 | ✅ | [239. Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum/) | 49.4% | $\color{#ff375f}{\textsf{Hard}}$ | [C++](./Problems/P239%20-%20Sliding%20Window%20Maximum%20-%20Hard) |
@@ -96,14 +100,18 @@
 | ✅ | [404. Sum of Left Leaves](https://leetcode.com/problems/sum-of-left-leaves/) | 63.3% | $\color{#00b8a3}{\textsf{Easy}}$ | [C++](./Problems/P404%20-%20Sum%20of%20Left%20Leaves%20-%20Easy) |
 | ✅ | [463. Island Perimeter](https://leetcode.com/problems/island-perimeter/) | 74.5% | $\color{#00b8a3}{\textsf{Easy}}$ | [C++](./Problems/P463%20-%20Island%20Perimeter%20-%20Easy) |
 | ✅ | [496. Next Greater Element I](https://leetcode.com/problems/next-greater-element-i/) | 77.0% | $\color{#00b8a3}{\textsf{Easy}}$ | [C++](./Problems/P496%20-%20Next%20Greater%20Element%20I%20-%20Easy) |
+| ✅ | [530. Minimum Absolute Difference in BST](https://leetcode.com/problems/minimum-absolute-difference-in-bst/) | 59.9% | $\color{#00b8a3}{\textsf{Easy}}$ | [C++](./Problems/P530%20-%20Minimum%20Absolute%20Difference%20in%20BST%20-%20Easy) |
+| ✅ | [543. Diameter of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/) | 66.5% | $\color{#00b8a3}{\textsf{Easy}}$ | [C++](./Problems/P543%20-%20Diameter%20of%20Binary%20Tree%20-%20Easy) |
 | ✅ | [560. Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | 48.4% | $\color{#ffc01e}{\textsf{Medium}}$ | [C++](./Problems/P560%20-%20Subarray%20Sum%20Equals%20K%20-%20Medium) |
 | ✅ | [622. Design Circular Queue](https://leetcode.com/problems/design-circular-queue/) | 55.9% | $\color{#ffc01e}{\textsf{Medium}}$ | [C++](./Problems/P622%20-%20Design%20Circular%20Queue%20-%20Medium) |
 | ✅ | [643. Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/) | 49.5% | $\color{#00b8a3}{\textsf{Easy}}$ | [C++](./Problems/P643%20-%20Maximum%20Average%20Subarray%20I%20-%20Easy) |
+| ✅ | [692. Top K Frequent Words](https://leetcode.com/problems/top-k-frequent-words/) | 60.8% | $\color{#ffc01e}{\textsf{Medium}}$ | [C++](./Problems/P692%20-%20Top%20K%20Frequent%20Words%20-%20Medium) |
 | ✅ | [846. Hand of Straights](https://leetcode.com/problems/hand-of-straights/) | 58.5% | $\color{#ffc01e}{\textsf{Medium}}$ | [C++](./Problems/P846%20-%20Hand%20of%20Straights%20-%20Medium) |
 | ✅ | [918. Maximum Sum Circular Subarray](https://leetcode.com/problems/maximum-sum-circular-subarray/) | 52.0% | $\color{#ffc01e}{\textsf{Medium}}$ | [C++](./Problems/P918%20-%20Maximum%20Sum%20Circular%20Subarray%20-%20Medium) |
 | ✅ | [953. Verifying an Alien Dictionary](https://leetcode.com/problems/verifying-an-alien-dictionary/) | 56.2% | $\color{#00b8a3}{\textsf{Easy}}$ | [C++](./Problems/P953%20-%20Verifying%20an%20Alien%20Dictionary%20-%20Easy) |
 | ✅ | [958. Check Completeness of a Binary Tree](https://leetcode.com/problems/check-completeness-of-a-binary-tree/) | 59.7% | $\color{#ffc01e}{\textsf{Medium}}$ | [C++](./Problems/P958%20-%20Check%20Completeness%20of%20a%20Binary%20Tree%20-%20Medium) |
 | ✅ | [973. K Closest Points to Origin](https://leetcode.com/problems/k-closest-points-to-origin/) | 69.5% | $\color{#ffc01e}{\textsf{Medium}}$ | [C++](./Problems/P973%20-%20K%20Closest%20Points%20to%20Origin%20-%20Medium) |
+| ✅ | [987. Vertical Order Traversal of a Binary Tree](https://leetcode.com/problems/vertical-order-traversal-of-a-binary-tree/) | 55.0% | $\color{#ff375f}{\textsf{Hard}}$ | [C++](./Problems/P987%20-%20Vertical%20Order%20Traversal%20of%20a%20Binary%20Tree%20-%20Hard) |
 | ✅ | [994. Rotting Oranges](https://leetcode.com/problems/rotting-oranges/) | 59.7% | $\color{#ffc01e}{\textsf{Medium}}$ | [C++](./Problems/P994%20-%20Rotting%20Oranges%20-%20Medium) |
 | ✅ | [1207. Unique Number of Occurrences](https://leetcode.com/problems/unique-number-of-occurrences/) | 79.0% | $\color{#00b8a3}{\textsf{Easy}}$ | [C++](./Problems/P1207%20-%20Unique%20Number%20of%20Occurrences%20-%20Easy) |
 | ✅ | [1254. Number of Closed Islands](https://leetcode.com/problems/number-of-closed-islands/) | 70.6% | $\color{#ffc01e}{\textsf{Medium}}$ | [C++](./Problems/P1254%20-%20Number%20of%20Closed%20Islands%20-%20Medium) |
@@ -133,6 +141,7 @@
 
 | Contest | Solved | Pushed | Solutions |
 |---|:-:|:-:|:-:|
+| 🏆 Weekly Contest 530 | 0 | Nov 29, 2026 | [View](./Contests/Weekly%20Contest%20530) |
 | 🏆 Weekly Contest 528 | 0 | Nov 19, 2026 | [View](./Contests/Weekly%20Contest%20528) |
 | 🏆 Biweekly Contest 194 | 2 | Oct 26, 2026 | [View](./Contests/Biweekly%20Contest%20194) |
 

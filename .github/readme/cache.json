@@ -30,7 +30,7 @@
       "2026-11-23": 2,
       "2026-11-26": 1,
       "2026-11-28": 25,
-      "2026-11-29": 3
+      "2026-11-29": 8
     },
     "streak": 17,
     "totalActiveDays": 30,
@@ -374,6 +374,17 @@
         "Simulation"
       ]
     },
+    "208": {
+      "acRate": 70.3,
+      "difficulty": "Medium",
+      "slug": "implement-trie-prefix-tree",
+      "tags": [
+        "Hash Table",
+        "String",
+        "Design",
+        "Trie"
+      ]
+    },
     "21": {
       "acRate": 69.1,
       "difficulty": "Easy",
@@ -451,6 +462,17 @@
         "Queue"
       ]
     },
+    "226": {
+      "acRate": 80.6,
+      "difficulty": "Easy",
+      "slug": "invert-binary-tree",
+      "tags": [
+        "Tree",
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Binary Tree"
+      ]
+    },
     "2279": {
       "acRate": 68.4,
       "difficulty": "Medium",
@@ -473,6 +495,17 @@
         "Tournament Sort"
       ]
     },
+    "230": {
+      "acRate": 77.5,
+      "difficulty": "Medium",
+      "slug": "kth-smallest-element-in-a-bst",
+      "tags": [
+        "Tree",
+        "Depth-First Search",
+        "Binary Search Tree",
+        "Binary Tree"
+      ]
+    },
     "231": {
       "acRate": 50.7,
       "difficulty": "Easy",
@@ -491,6 +524,19 @@
         "Stack",
         "Design",
         "Queue"
+      ]
+    },
+    "235": {
+      "acRate": 71.7,
+      "difficulty": "Medium",
+      "slug": "lowest-common-ancestor-of-a-binary-search-tree",
+      "tags": [
+        "Tree",
+        "Depth-First Search",
+        "Binary Search Tree",
+        "Binary Tree",
+        "Binary Lifting",
+        "Lowest Common Ancestor"
       ]
     },
     "236": {
@@ -754,6 +800,29 @@
         "Monotonic Stack"
       ]
     },
+    "530": {
+      "acRate": 59.9,
+      "difficulty": "Easy",
+      "slug": "minimum-absolute-difference-in-bst",
+      "tags": [
+        "Tree",
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Binary Search Tree",
+        "Binary Tree"
+      ]
+    },
+    "543": {
+      "acRate": 66.5,
+      "difficulty": "Easy",
+      "slug": "diameter-of-binary-tree",
+      "tags": [
+        "Tree",
+        "Depth-First Search",
+        "Binary Tree",
+        "DP on Trees"
+      ]
+    },
     "560": {
       "acRate": 48.4,
       "difficulty": "Medium",
@@ -791,6 +860,21 @@
       "tags": [
         "Array",
         "Math"
+      ]
+    },
+    "692": {
+      "acRate": 60.8,
+      "difficulty": "Medium",
+      "slug": "top-k-frequent-words",
+      "tags": [
+        "Array",
+        "Hash Table",
+        "String",
+        "Trie",
+        "Sorting",
+        "Heap (Priority Queue)",
+        "Bucket Sort",
+        "Counting"
       ]
     },
     "75": {
@@ -885,6 +969,19 @@
         "Binary Tree"
       ]
     },
+    "987": {
+      "acRate": 55.0,
+      "difficulty": "Hard",
+      "slug": "vertical-order-traversal-of-a-binary-tree",
+      "tags": [
+        "Hash Table",
+        "Tree",
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Sorting",
+        "Binary Tree"
+      ]
+    },
     "994": {
       "acRate": 59.7,
       "difficulty": "Medium",
@@ -897,9 +994,9 @@
     }
   },
   "totals": {
-    "All": 4124,
-    "Easy": 978,
-    "Hard": 994,
-    "Medium": 2152
+    "All": 4128,
+    "Easy": 979,
+    "Hard": 995,
+    "Medium": 2154
   }
 }
