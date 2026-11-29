@@ -1,15 +1,17 @@
 #include <iostream>
 #include <bits/stdc++.h>
-
+#include <TestCase.h>
 using namespace std;
 
-struct TreeNode {
-    int val;
-    TreeNode *left;
-    TreeNode *right;
-    TreeNode(int x) : val(x), left(NULL), right(NULL) {}
-};
-
+/**
+ * Definition for a binary tree node.
+ * struct TreeNode {
+ *     int val;
+ *     TreeNode *left;
+ *     TreeNode *right;
+ *     TreeNode(int x) : val(x), left(NULL), right(NULL) {}
+ * };
+ */
 class Solution {
 public:
     TreeNode* dfs(TreeNode* root, TreeNode* p, TreeNode* q){
@@ -40,35 +42,15 @@ public:
     }
 };
 
+
+
 int main(){
-    TreeNode* root = new TreeNode(3);
-    TreeNode* c1 = new TreeNode(5);
-    TreeNode* c2 = new TreeNode(1);
-    TreeNode* c3 = new TreeNode(6);
-    TreeNode* c4 = new TreeNode(2);
-    TreeNode* c5 = new TreeNode(0);
-    TreeNode* c6 = new TreeNode(8);
-    TreeNode* c7 = new TreeNode(7);
-    TreeNode* c8 = new TreeNode(4);
-    root->left = c1;
-    root->right = c2;
-    c1->left = c3;
-    c1->right = c4;
-    c4->left = c7;
-    c4->right = c8;
-    c2->left = c5;
-    c2->right = c6;
-    auto answer = Solution().lowestCommonAncestor(root,c1,c8);
+    // TreeNode* root = buildTree("[3,5,1,6,2,0,8,null,null,7,4]");
+    // auto answer = Solution().lowestCommonAncestor();
     
-    // for(int i = 0;i<answer.size();i++){
-    //     cout << endl;
-    //     for(int j = 0;j<answer[i].size();j++){
-    //         cout<< answer[i][j];
-    //     }
-    // }
-    // for(int i = 0;i<answer.size();i++){
-    //     cout<< answer[i] << " ";
-    // }
-    std::cout << answer->val <<endl;
+    // cout2DVector(&answer);   // vector<vector<T>>
+    // coutVector(&answer);     // vector<T>
+    // coutBool(&answer); //True or False
+    // std::cout << answer <<endl;
     return 0;
 }
