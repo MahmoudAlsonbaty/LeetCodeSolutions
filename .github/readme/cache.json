@@ -30,10 +30,11 @@
       "2026-11-23": 2,
       "2026-11-26": 1,
       "2026-11-28": 25,
-      "2026-11-29": 8
+      "2026-11-29": 8,
+      "2026-12-12": 1
     },
     "streak": 17,
-    "totalActiveDays": 30,
+    "totalActiveDays": 31,
     "username": "MahmoudAlsonbaty"
   },
   "questions": {
@@ -994,9 +995,9 @@
     }
   },
   "totals": {
-    "All": 4138,
-    "Easy": 979,
-    "Hard": 999,
-    "Medium": 2160
+    "All": 4142,
+    "Easy": 980,
+    "Hard": 1000,
+    "Medium": 2162
   }
 }
